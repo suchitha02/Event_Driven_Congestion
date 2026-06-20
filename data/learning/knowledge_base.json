@@ -1,0 +1,475 @@
+{
+  "version": 1,
+  "last_updated": "2026-06-20T11:07:21.907271+00:00",
+  "event_stats": {
+    "accident": {
+      "count": 87,
+      "avg_duration_min": 47.9,
+      "median_duration_min": 40.0,
+      "p90_duration_min": 87.0,
+      "high_priority_pct": 66.7,
+      "road_closure_pct": 3.4,
+      "avg_manpower": 6.5,
+      "peak_hour_pct": 40.2
+    },
+    "congestion": {
+      "count": 22,
+      "avg_duration_min": 74.7,
+      "median_duration_min": 71.5,
+      "p90_duration_min": 135.0,
+      "high_priority_pct": 68.2,
+      "road_closure_pct": 9.1,
+      "avg_manpower": 6.2,
+      "peak_hour_pct": 27.3
+    },
+    "construction": {
+      "count": 53,
+      "avg_duration_min": 366.2,
+      "median_duration_min": 295.6,
+      "p90_duration_min": 1058.5,
+      "high_priority_pct": 60.4,
+      "road_closure_pct": 20.8,
+      "avg_manpower": 5.4,
+      "peak_hour_pct": 37.7
+    },
+    "others": {
+      "count": 235,
+      "avg_duration_min": 186.3,
+      "median_duration_min": 75.3,
+      "p90_duration_min": 532.7,
+      "high_priority_pct": 62.6,
+      "road_closure_pct": 8.9,
+      "avg_manpower": 3.2,
+      "peak_hour_pct": 29.8
+    },
+    "pot_holes": {
+      "count": 32,
+      "avg_duration_min": 338.6,
+      "median_duration_min": 36.4,
+      "p90_duration_min": 1316.7,
+      "high_priority_pct": 40.6,
+      "road_closure_pct": 15.6,
+      "avg_manpower": 2.6,
+      "peak_hour_pct": 9.4
+    },
+    "procession": {
+      "count": 13,
+      "avg_duration_min": 54.5,
+      "median_duration_min": 36.5,
+      "p90_duration_min": 117.3,
+      "high_priority_pct": 23.1,
+      "road_closure_pct": 23.1,
+      "avg_manpower": 9.2,
+      "peak_hour_pct": 46.2
+    },
+    "protest": {
+      "count": 3,
+      "avg_duration_min": 28.6,
+      "median_duration_min": 30.7,
+      "p90_duration_min": 35.7,
+      "high_priority_pct": 66.7,
+      "road_closure_pct": 0.0,
+      "avg_manpower": 9.3,
+      "peak_hour_pct": 33.3
+    },
+    "road_conditions": {
+      "count": 31,
+      "avg_duration_min": 421.4,
+      "median_duration_min": 245.9,
+      "p90_duration_min": 1107.1,
+      "high_priority_pct": 67.7,
+      "road_closure_pct": 12.9,
+      "avg_manpower": 3.1,
+      "peak_hour_pct": 22.6
+    },
+    "test_demo": {
+      "count": 2,
+      "avg_duration_min": 1.8,
+      "median_duration_min": 1.8,
+      "p90_duration_min": 2.3,
+      "high_priority_pct": 0.0,
+      "road_closure_pct": 0.0,
+      "avg_manpower": 2.0,
+      "peak_hour_pct": 50.0
+    },
+    "tree_fall": {
+      "count": 103,
+      "avg_duration_min": 294.5,
+      "median_duration_min": 90.5,
+      "p90_duration_min": 948.7,
+      "high_priority_pct": 33.0,
+      "road_closure_pct": 44.7,
+      "avg_manpower": 4.2,
+      "peak_hour_pct": 41.7
+    },
+    "vehicle_breakdown": {
+      "count": 1786,
+      "avg_duration_min": 50.2,
+      "median_duration_min": 40.7,
+      "p90_duration_min": 107.2,
+      "high_priority_pct": 67.0,
+      "road_closure_pct": 4.4,
+      "avg_manpower": 3.3,
+      "peak_hour_pct": 29.2
+    },
+    "water_logging": {
+      "count": 100,
+      "avg_duration_min": 311.2,
+      "median_duration_min": 112.7,
+      "p90_duration_min": 1040.3,
+      "high_priority_pct": 59.0,
+      "road_closure_pct": 11.0,
+      "avg_manpower": 4.3,
+      "peak_hour_pct": 36.0
+    }
+  },
+  "zone_stats": {
+    "Central Zone 1": {
+      "count": 78,
+      "avg_duration_min": 78.8,
+      "median_duration_min": 49.9,
+      "p90_duration_min": 130.6,
+      "high_priority_pct": 83.3,
+      "road_closure_pct": 7.7,
+      "avg_manpower": 3.7,
+      "peak_hour_pct": 29.5
+    },
+    "Central Zone 2": {
+      "count": 226,
+      "avg_duration_min": 71.2,
+      "median_duration_min": 44.3,
+      "p90_duration_min": 110.8,
+      "high_priority_pct": 57.5,
+      "road_closure_pct": 7.5,
+      "avg_manpower": 3.2,
+      "peak_hour_pct": 23.0
+    },
+    "East Zone 1": {
+      "count": 71,
+      "avg_duration_min": 128.7,
+      "median_duration_min": 43.7,
+      "p90_duration_min": 147.5,
+      "high_priority_pct": 56.3,
+      "road_closure_pct": 4.2,
+      "avg_manpower": 3.2,
+      "peak_hour_pct": 25.4
+    },
+    "East Zone 2": {
+      "count": 68,
+      "avg_duration_min": 101.1,
+      "median_duration_min": 61.7,
+      "p90_duration_min": 223.5,
+      "high_priority_pct": 23.5,
+      "road_closure_pct": 17.6,
+      "avg_manpower": 3.3,
+      "peak_hour_pct": 42.6
+    },
+    "North Zone 1": {
+      "count": 74,
+      "avg_duration_min": 111.8,
+      "median_duration_min": 50.8,
+      "p90_duration_min": 123.0,
+      "high_priority_pct": 79.7,
+      "road_closure_pct": 6.8,
+      "avg_manpower": 3.9,
+      "peak_hour_pct": 24.3
+    },
+    "North Zone 2": {
+      "count": 130,
+      "avg_duration_min": 106.4,
+      "median_duration_min": 43.5,
+      "p90_duration_min": 206.6,
+      "high_priority_pct": 82.3,
+      "road_closure_pct": 5.4,
+      "avg_manpower": 3.8,
+      "peak_hour_pct": 26.9
+    },
+    "South Zone 1": {
+      "count": 39,
+      "avg_duration_min": 128.0,
+      "median_duration_min": 61.1,
+      "p90_duration_min": 155.3,
+      "high_priority_pct": 30.8,
+      "road_closure_pct": 2.6,
+      "avg_manpower": 2.8,
+      "peak_hour_pct": 12.8
+    },
+    "South Zone 2": {
+      "count": 69,
+      "avg_duration_min": 87.3,
+      "median_duration_min": 49.4,
+      "p90_duration_min": 120.2,
+      "high_priority_pct": 76.8,
+      "road_closure_pct": 7.2,
+      "avg_manpower": 4.0,
+      "peak_hour_pct": 36.2
+    },
+    "West Zone 1": {
+      "count": 176,
+      "avg_duration_min": 65.0,
+      "median_duration_min": 45.8,
+      "p90_duration_min": 114.1,
+      "high_priority_pct": 67.0,
+      "road_closure_pct": 4.0,
+      "avg_manpower": 3.5,
+      "peak_hour_pct": 32.4
+    },
+    "West Zone 2": {
+      "count": 145,
+      "avg_duration_min": 85.9,
+      "median_duration_min": 43.3,
+      "p90_duration_min": 117.4,
+      "high_priority_pct": 87.6,
+      "road_closure_pct": 4.8,
+      "avg_manpower": 3.6,
+      "peak_hour_pct": 33.1
+    },
+    "unknown": {
+      "count": 1391,
+      "avg_duration_min": 107.4,
+      "median_duration_min": 45.6,
+      "p90_duration_min": 153.4,
+      "high_priority_pct": 61.3,
+      "road_closure_pct": 8.2,
+      "avg_manpower": 3.6,
+      "peak_hour_pct": 31.6
+    }
+  },
+  "corridor_stats": {
+    "Airport New South Road": {
+      "count": 18,
+      "avg_duration_min": 153.0,
+      "median_duration_min": 60.1,
+      "p90_duration_min": 415.2,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 11.1,
+      "avg_manpower": 4.3,
+      "peak_hour_pct": 27.8
+    },
+    "Bannerghata Road": {
+      "count": 37,
+      "avg_duration_min": 58.7,
+      "median_duration_min": 34.2,
+      "p90_duration_min": 120.7,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 5.4,
+      "avg_manpower": 3.9,
+      "peak_hour_pct": 35.1
+    },
+    "Bellary Road 1": {
+      "count": 194,
+      "avg_duration_min": 105.2,
+      "median_duration_min": 42.7,
+      "p90_duration_min": 151.6,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 5.7,
+      "avg_manpower": 3.7,
+      "peak_hour_pct": 27.3
+    },
+    "Bellary Road 2": {
+      "count": 115,
+      "avg_duration_min": 105.2,
+      "median_duration_min": 47.6,
+      "p90_duration_min": 146.7,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 3.5,
+      "avg_manpower": 4.2,
+      "peak_hour_pct": 31.3
+    },
+    "CBD 1": {
+      "count": 6,
+      "avg_duration_min": 39.0,
+      "median_duration_min": 44.9,
+      "p90_duration_min": 59.9,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 16.7,
+      "avg_manpower": 3.3,
+      "peak_hour_pct": 16.7
+    },
+    "CBD 2": {
+      "count": 26,
+      "avg_duration_min": 120.0,
+      "median_duration_min": 66.1,
+      "p90_duration_min": 178.4,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 0.0,
+      "avg_manpower": 3.6,
+      "peak_hour_pct": 26.9
+    },
+    "Hennur Main Road": {
+      "count": 21,
+      "avg_duration_min": 84.0,
+      "median_duration_min": 81.7,
+      "p90_duration_min": 136.0,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 4.8,
+      "avg_manpower": 4.9,
+      "peak_hour_pct": 19.0
+    },
+    "Hosur Road": {
+      "count": 94,
+      "avg_duration_min": 77.4,
+      "median_duration_min": 57.6,
+      "p90_duration_min": 117.1,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 4.3,
+      "avg_manpower": 4.2,
+      "peak_hour_pct": 44.7
+    },
+    "IRR(Thanisandra road)": {
+      "count": 12,
+      "avg_duration_min": 60.4,
+      "median_duration_min": 49.2,
+      "p90_duration_min": 88.7,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 16.7,
+      "avg_manpower": 3.7,
+      "peak_hour_pct": 25.0
+    },
+    "Magadi Road": {
+      "count": 94,
+      "avg_duration_min": 77.7,
+      "median_duration_min": 48.6,
+      "p90_duration_min": 124.1,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 4.3,
+      "avg_manpower": 3.7,
+      "peak_hour_pct": 25.5
+    },
+    "Mysore Road": {
+      "count": 291,
+      "avg_duration_min": 79.7,
+      "median_duration_min": 40.4,
+      "p90_duration_min": 122.0,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 10.7,
+      "avg_manpower": 3.7,
+      "peak_hour_pct": 28.5
+    },
+    "Non-corridor": {
+      "count": 884,
+      "avg_duration_min": 115.9,
+      "median_duration_min": 48.9,
+      "p90_duration_min": 185.7,
+      "high_priority_pct": 0.0,
+      "road_closure_pct": 11.7,
+      "avg_manpower": 3.0,
+      "peak_hour_pct": 30.5
+    },
+    "ORR East 1": {
+      "count": 73,
+      "avg_duration_min": 138.9,
+      "median_duration_min": 43.2,
+      "p90_duration_min": 145.9,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 4.1,
+      "avg_manpower": 3.8,
+      "peak_hour_pct": 30.1
+    },
+    "ORR East 2": {
+      "count": 31,
+      "avg_duration_min": 79.2,
+      "median_duration_min": 31.9,
+      "p90_duration_min": 102.8,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 3.2,
+      "avg_manpower": 3.6,
+      "peak_hour_pct": 25.8
+    },
+    "ORR North 1": {
+      "count": 72,
+      "avg_duration_min": 121.5,
+      "median_duration_min": 51.6,
+      "p90_duration_min": 188.2,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 4.2,
+      "avg_manpower": 4.3,
+      "peak_hour_pct": 30.6
+    },
+    "ORR North 2": {
+      "count": 64,
+      "avg_duration_min": 60.3,
+      "median_duration_min": 44.5,
+      "p90_duration_min": 118.0,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 3.1,
+      "avg_manpower": 3.7,
+      "peak_hour_pct": 31.2
+    },
+    "ORR West 1": {
+      "count": 62,
+      "avg_duration_min": 128.6,
+      "median_duration_min": 58.0,
+      "p90_duration_min": 145.7,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 0.0,
+      "avg_manpower": 3.8,
+      "peak_hour_pct": 32.3
+    },
+    "Old Airport Road": {
+      "count": 31,
+      "avg_duration_min": 81.2,
+      "median_duration_min": 63.5,
+      "p90_duration_min": 122.7,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 3.2,
+      "avg_manpower": 3.6,
+      "peak_hour_pct": 19.4
+    },
+    "Old Madras Road": {
+      "count": 64,
+      "avg_duration_min": 57.1,
+      "median_duration_min": 38.0,
+      "p90_duration_min": 92.6,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 1.6,
+      "avg_manpower": 4.1,
+      "peak_hour_pct": 40.6
+    },
+    "Tumkur Road": {
+      "count": 206,
+      "avg_duration_min": 88.7,
+      "median_duration_min": 35.0,
+      "p90_duration_min": 118.1,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 2.4,
+      "avg_manpower": 3.8,
+      "peak_hour_pct": 30.1
+    },
+    "Varthur Road": {
+      "count": 25,
+      "avg_duration_min": 56.8,
+      "median_duration_min": 46.9,
+      "p90_duration_min": 125.9,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 4.0,
+      "avg_manpower": 3.5,
+      "peak_hour_pct": 24.0
+    },
+    "West of Chord Road": {
+      "count": 43,
+      "avg_duration_min": 51.4,
+      "median_duration_min": 38.2,
+      "p90_duration_min": 111.0,
+      "high_priority_pct": 100.0,
+      "road_closure_pct": 4.7,
+      "avg_manpower": 3.8,
+      "peak_hour_pct": 30.2
+    },
+    "unknown": {
+      "count": 4,
+      "avg_duration_min": 3.4,
+      "median_duration_min": 1.9,
+      "p90_duration_min": 7.0,
+      "high_priority_pct": 25.0,
+      "road_closure_pct": 0.0,
+      "avg_manpower": 5.2,
+      "peak_hour_pct": 100.0
+    }
+  },
+  "model_versions": [
+    "v1 \u2014 20260618_125332 | events=8173 | clf_macroF1=0.549 | reg_R2=+0.036",
+    "v2 \u2014 20260620_103837 | events=8173 | clf_macroF1=0.868 | reg_R2=+0.036"
+  ],
+  "total_events": 2467
+}

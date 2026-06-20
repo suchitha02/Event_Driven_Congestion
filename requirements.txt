@@ -1,0 +1,28 @@
+# Install with: pip install -r requirements.txt --break-system-packages
+# (no version pins — uses whatever is current in your environment)
+
+# Core ML & Data
+pandas
+numpy
+scikit-learn
+joblib
+lightgbm
+imbalanced-learn
+
+# Optimisation (ILP solver for multi-event resource allocation)
+PuLP
+
+# API
+fastapi
+uvicorn[standard]
+pydantic
+requests
+
+# Notebook / EDA
+jupyter
+matplotlib
+seaborn
+ipykernel
+
+# Utilities
+python-multipart
